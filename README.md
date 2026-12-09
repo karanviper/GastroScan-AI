@@ -138,7 +138,6 @@ GASTROSCAN_AI/
 │
 ├── app.py
 ├── best_gastroscan_model.keras
-├── gastroscan_model.keras
 ├── class_names.json
 ├── dataset_split.csv
 │
@@ -152,20 +151,20 @@ GASTROSCAN_AI/
 │
 ├── training_log.csv
 ├── requirements.txt
+├── .gitignore
 ├── README.md
 ├── PROJECT_REPORT.md
 ├── architecture.md
 │
-├── screenshots/
-│   ├── 01_overview.png
-│   ├── 02_image_analysis.png
-│   ├── 03_gradcam.png
-│   ├── 04_analytics.png
-│   └── 05_reports.png
-│
-├── dataset/
-└── gastro_env/
+└── screenshots/
+    ├── 01_overview.png
+    ├── 02_image_analysis.png
+    ├── 03_gradcam.png
+    ├── 04_analytics.png
+    └── 05_reports.png
 ```
+
+The local virtual environment (`gastro_env/`) and original dataset (`dataset/`) are intentionally excluded from this repository. Install the dependencies and obtain the dataset separately if you want to reproduce model training.
 
 ## 10. Installation and Execution
 
@@ -210,7 +209,7 @@ The Streamlit application will start locally in your web browser.
 
 ## 11. Screenshots
 
-The `screenshots` directory contains the following application screenshots:
+The `screenshots/` directory contains the following application screenshots:
 
 1. Overview Dashboard
 2. AI Image Analysis
